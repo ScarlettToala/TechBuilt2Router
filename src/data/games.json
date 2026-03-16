@@ -1,0 +1,26 @@
+[
+    {
+        "id": 1,
+        "title": "Tears of the Kingdom",
+        "price": 60,
+        "image": "public/images/zelda.png"
+    },
+    {
+        "id": 2,
+        "title": "Elden Ring",
+        "price": 50,
+        "image": "public/images/elden.png"
+    },
+    {
+        "id": 3,
+        "title": "Super Mario Bros. Wonder",
+        "price": 45,
+        "image": "public/images/mario.png"
+    },
+    {
+        "id": 4,
+        "title": "cyberpunk 2077",
+        "price": 40,
+        "image": "public/images/cyberpunk.png"
+    }
+]
